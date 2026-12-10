@@ -1,0 +1,20 @@
+
+import snappy
+
+C = snappy.RationalTangle(1)
+Id = snappy.IdentityBraid(1)
+x = sigma_1 = C | Id | Id 
+yinv = sigma_2_inverse = Id | -C | Id
+zinv = sigma_3_inverse = Id | Id | -C
+T = []
+twist = (yinv)
+
+for n in range(1,10):
+    twist = twist * yinv
+    L = (yinv * zinv * x * x * twist).numerator_closure()
+    E = L.exterior() 
+    E.canonize()
+    T.append(E)
+    n=n+1
+
+KS = [snappy.Manifold(m.triangulation_isosig()) for m in T]
