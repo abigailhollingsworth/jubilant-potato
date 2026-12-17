@@ -1,3 +1,6 @@
+# This was written by Hall, Schleimer, Segerman, and edited by Chris Atkinson who updated their original python script that used Pillow for SnapPy. 
+# This is that SnapPy script, the original is found in the url:
+# https://www.segerman.org/dehn_surgery_images/dehn_surg_space.py
 
 import snappy
 from PIL import Image #Python Imaging Library
