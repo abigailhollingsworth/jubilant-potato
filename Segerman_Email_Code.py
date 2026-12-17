@@ -1,3 +1,8 @@
+# This code was written by Henry Segerman and is inspired by the code in 
+# https://www.segerman.org/dehn_surgery_images/dehn_surg_space.py
+# He wrote this following an email enquiry from me about recreating the pictures of Dehn surgery space on 
+# https://www.segerman.org/dehn_surgery_images.html
+
 #!/Library/Frameworks/Python.framework/Versions/2.7/bin/python2.7-32
 ###above makes it use python2.7-32, the 32 bit version, which snappy needs
 
